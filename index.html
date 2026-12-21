@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Team Dashboard — November 2026</title>
+<title>Team Dashboard — December 2026</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/2.44.0/iconfont/tabler-icons.min.css">
 <style>
 :root{--bg:#fff;--bg2:#f7f7f5;--border:#e0ddd6;--text:#1a1a18;--text2:#6b6a65;--green:#639922;--amber:#EF9F27;--red:#E24B4A;--gbg:#EAF3DE;--gfg:#27500A;--abg:#FAEEDA;--afg:#633806;--rbg:#FCEBEB;--rfg:#791F1F;--bbg:#E6F1FB;--bfg:#0C447C;--pbg:#EEEDFE;--pfg:#3C3489;--r:10px;--sh:0 1px 4px rgba(0,0,0,.07)}
@@ -80,7 +80,7 @@ tr:hover td{background:var(--bg2)}
 </head>
 <body>
 <header>
-  <div class="logo"><div class="dot"></div>Team Dashboard &mdash; November 2026</div>
+  <div class="logo"><div class="dot"></div>Team Dashboard &mdash; December 2026</div>
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
     <span class="live"><span class="ldot"></span><span id="lbl">Loading...</span></span>
     <span class="hmeta" id="wkLabel"></span>
@@ -106,7 +106,7 @@ tr:hover td{background:var(--bg2)}
           <div style="font-size:12px" id="nbaText"></div>
         </div>
       </div>
-      <p class="sec">November running total &mdash; % to goal</p>
+      <p class="sec">December running total &mdash; % to goal</p>
       <div class="tg">
         <div class="tb"><div style="font-size:12px;color:var(--text2);margin-bottom:5px">Team Intrusion</div><div class="tbig" id="ti-p"></div><div style="font-size:11px;color:var(--text2);margin-top:2px" id="ti-d"></div><div class="pw"><div class="pb" id="ti-b"></div></div><div style="font-size:10px;color:var(--text2);margin-top:4px" id="ti-bk"></div></div>
         <div class="tb"><div style="font-size:12px;color:var(--text2);margin-bottom:5px">Chamblee</div><div class="tbig" id="ch-p"></div><div style="font-size:11px;color:var(--text2);margin-top:2px" id="ch-d"></div><div class="pw"><div class="pb" id="ch-b"></div></div><div style="font-size:10px;color:var(--text2);margin-top:4px" id="ch-bk"></div></div>
@@ -133,7 +133,7 @@ tr:hover td{background:var(--bg2)}
       </div>
       <div class="stabs">
         <button class="stab on" onclick="slb('wk',event)">This week</button>
-        <button class="stab" onclick="slb('mo',event)">November monthly</button>
+        <button class="stab" onclick="slb('mo',event)">December monthly</button>
       </div>
       <div id="lb-wk">
         <div style="background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:11px 14px;margin-bottom:16px;font-size:12px;line-height:1.7">
@@ -158,7 +158,7 @@ tr:hover td{background:var(--bg2)}
     <div id="pg-pw" class="pg">
       <div class="month-header">
         <div>
-          <div style="font-size:16px;font-weight:600">November 2026 &mdash; Week by Week</div>
+          <div style="font-size:16px;font-weight:600">December 2026 &mdash; Week by Week</div>
           <div style="font-size:12px;color:var(--text2);margin-top:3px">GP, loads &amp; calls by week &middot; Resets each new month</div>
         </div>
         <div id="moNBABadge"></div>
@@ -169,12 +169,12 @@ tr:hover td{background:var(--bg2)}
         <thead>
           <tr>
             <th rowspan="2" style="vertical-align:bottom">Team</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 1 (Nov 2&ndash;6)</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 2 (Nov 9&ndash;13)</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 3 (Nov 16&ndash;20)</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 4 (Nov 23&ndash;27)</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 5 (Nov 30)</th>
-            <th rowspan="2" style="vertical-align:bottom">November MTD</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 1 (Nov 30&ndash;Dec 4)</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 2 (Dec 7&ndash;11)</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 3 (Dec 14&ndash;18)</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 4 (Dec 21&ndash;25)</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 5 (Dec 28&ndash;31)</th>
+            <th rowspan="2" style="vertical-align:bottom">December MTD</th>
             <th rowspan="2" style="vertical-align:bottom">% of goal</th>
           </tr>
           <tr>
@@ -192,12 +192,12 @@ tr:hover td{background:var(--bg2)}
         <thead>
           <tr>
             <th rowspan="2" style="vertical-align:bottom">Rep</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 1 (Nov 2&ndash;6)</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 2 (Nov 9&ndash;13)</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 3 (Nov 16&ndash;20)</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 4 (Nov 23&ndash;27)</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 5 (Nov 30)</th>
-            <th rowspan="2" style="vertical-align:bottom">November MTD</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 1 (Nov 30&ndash;Dec 4)</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 2 (Dec 7&ndash;11)</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 3 (Dec 14&ndash;18)</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 4 (Dec 21&ndash;25)</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 5 (Dec 28&ndash;31)</th>
+            <th rowspan="2" style="vertical-align:bottom">December MTD</th>
             <th rowspan="2" style="vertical-align:bottom">% of goal</th>
             <th rowspan="2" style="vertical-align:bottom">NBA</th>
           </tr>
@@ -221,12 +221,12 @@ tr:hover td{background:var(--bg2)}
         <thead>
           <tr>
             <th rowspan="2" style="vertical-align:bottom">Rep</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 1 (Aug 3&ndash;7)</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 2 (Aug 10&ndash;14)</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 3 (Aug 17&ndash;21)</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 4 (Aug 24&ndash;28)</th>
-            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 5 (Aug 31)</th>
-            <th rowspan="2" style="vertical-align:bottom">August MTD</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 1 (Nov 2&ndash;6)</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 2 (Nov 9&ndash;13)</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 3 (Nov 16&ndash;20)</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 4 (Nov 23&ndash;27)</th>
+            <th colspan="2" style="text-align:center;border-bottom:1px solid var(--border)">Week 5 (Nov 30)</th>
+            <th rowspan="2" style="vertical-align:bottom">November MTD</th>
             <th rowspan="2" style="vertical-align:bottom">% of goal</th>
             <th rowspan="2" style="vertical-align:bottom">NBA</th>
           </tr>
@@ -249,17 +249,16 @@ tr:hover td{background:var(--bg2)}
 var DATA_URL = 'data.json';
 var D = null;
 var DAY_LABELS = ['Mon','Tue','Wed','Thu','Fri'];
-// November 2026: 21 working days (Thanksgiving not trimmed yet)
+// December 2026: 23 working days
 // Days tracked so far comes from data.json monthDaysTracked
-// Remaining days = 20 - monthDaysTracked
-// Daily GP goal per rep = goal / 20
+// Daily GP goal per rep = goal / monthTotalDays
 var JUNE_HISTORY = {
   reps: [
-    {name:'Alex McClellan', team:'intrusion', goal:16000, wk1:2518.68,wk1c:22,wk2:2963.39,wk2c:48,wk3:null,wk3c:null,wk4:null,wk4c:null,wk5:null,wk5c:null,wk1l:16,wk2l:14,wk3l:null,wk4l:null,wk5l:null,nba_wk1:1,nba_wk2:0,nba_wk3:null,nba_wk4:null,nba_wk5:null},
-    {name:'Dalton Martinez', team:'intrusion', goal:39000, wk1:9551.98,wk1c:103,wk2:13519.87,wk2c:69,wk3:null,wk3c:null,wk4:null,wk4c:null,wk5:null,wk5c:null,wk1l:47,wk2l:53,wk3l:null,wk4l:null,wk5l:null,nba_wk1:0,nba_wk2:1,nba_wk3:null,nba_wk4:null,nba_wk5:null},
-    {name:'Kieran Logue', team:'intrusion', goal:19000, wk1:2801.12,wk1c:203,wk2:3129.29,wk2c:207,wk3:null,wk3c:null,wk4:null,wk4c:null,wk5:null,wk5c:null,wk1l:24,wk2l:33,wk3l:null,wk4l:null,wk5l:null,nba_wk1:0,nba_wk2:0,nba_wk3:null,nba_wk4:null,nba_wk5:null},
-    {name:'Luke Kush', team:'chamblee', goal:141000, wk1:40133.25,wk1c:49,wk2:37043.38,wk2c:53,wk3:null,wk3c:null,wk4:null,wk4c:null,wk5:null,wk5c:null,wk1l:120,wk2l:133,wk3l:null,wk4l:null,wk5l:null,nba_wk1:0,nba_wk2:0,nba_wk3:null,nba_wk4:null,nba_wk5:null},
-    {name:'Spencer Hines', team:'chamblee', goal:121000, wk1:93594.05,wk1c:0,wk2:56406.05,wk2c:12,wk3:null,wk3c:null,wk4:null,wk4c:null,wk5:null,wk5c:null,wk1l:241,wk2l:157,wk3l:null,wk4l:null,wk5l:null,nba_wk1:0,nba_wk2:0,nba_wk3:null,nba_wk4:null,nba_wk5:null}
+    {name:'Alex McClellan', team:'intrusion', goal:16000, wk1:2518.68,wk1c:22,wk2:2963.39,wk2c:48,wk3:4689.88,wk3c:53,wk4:null,wk4c:null,wk5:null,wk5c:null,wk1l:16,wk2l:14,wk3l:16,wk4l:null,wk5l:null,nba_wk1:1,nba_wk2:0,nba_wk3:1,nba_wk4:null,nba_wk5:null},
+    {name:'Dalton Martinez', team:'intrusion', goal:39000, wk1:9551.98,wk1c:103,wk2:13378.78,wk2c:69,wk3:5632.76,wk3c:30,wk4:null,wk4c:null,wk5:null,wk5c:null,wk1l:47,wk2l:51,wk3l:38,wk4l:null,wk5l:null,nba_wk1:0,nba_wk2:1,nba_wk3:1,nba_wk4:null,nba_wk5:null},
+    {name:'Kieran Logue', team:'intrusion', goal:19000, wk1:2801.12,wk1c:203,wk2:3129.29,wk2c:207,wk3:2111.81,wk3c:209,wk4:null,wk4c:null,wk5:null,wk5c:null,wk1l:24,wk2l:33,wk3l:16,wk4l:null,wk5l:null,nba_wk1:0,nba_wk2:0,nba_wk3:1,nba_wk4:null,nba_wk5:null},
+    {name:'Luke Kush', team:'chamblee', goal:141000, wk1:40133.25,wk1c:49,wk2:36976.35,wk2c:53,wk3:24325.62,wk3c:39,wk4:null,wk4c:null,wk5:null,wk5c:null,wk1l:120,wk2l:132,wk3l:94,wk4l:null,wk5l:null,nba_wk1:0,nba_wk2:0,nba_wk3:1,nba_wk4:null,nba_wk5:null},
+    {name:'Spencer Hines', team:'chamblee', goal:121000, wk1:93594.05,wk1c:0,wk2:56406.05,wk2c:12,wk3:57733.5,wk3c:15,wk4:null,wk4c:null,wk5:null,wk5c:null,wk1l:241,wk2l:157,wk3l:146,wk4l:null,wk5l:null,nba_wk1:0,nba_wk2:0,nba_wk3:0,nba_wk4:null,nba_wk5:null}
   ]
 };
 function load(){
@@ -320,7 +319,7 @@ function moGPTotal(r){
   return (h?((h.wk1||0)+(h.wk2||0)+(h.wk3||0)):0)+wkGP(r);
 }
 function moPct(r){return Math.min(999,Math.round(moGPTotal(r)/r.goal*100));}
-// Daily GP goal = monthly goal / 21 working days in November
+// Daily GP goal = monthly goal / working days in December
 function dailyGPGoal(r){return r.goal/D.meta.monthTotalDays;}
 // GP on track % = MTD / (days tracked * daily goal)
 function gpOnTrackPct(r){
@@ -467,11 +466,11 @@ function renderPrevMonth(){
   document.getElementById('pmNote').textContent=pm.monthLabel+' final weekly numbers. Spencer’s drayage settles as containers deliver and McClellan’s warehouse settles in bulk, so their weekly splits can look lumpy. Kept here so reps can compare against the current month; rolls forward when a new month starts.';
   document.getElementById('pmRepTitle').textContent=pm.monthLabel+' — all reps by week';
   document.getElementById('pmTitle').textContent=pm.monthLabel+' — weekly breakdown';
-  var sortedPM=[].concat(pm.reps).sort(function(a,b){return (b.mtd||0)-(a.mtd||0);});
+  var sortedPM=[].concat(pm.reps).sort(function(a,b){return (b.monthGP||0)-(a.monthGP||0);});
   var pmRows='';
   for(var i=0;i<sortedPM.length;i++){
     var r=sortedPM[i];
-    var pctv=Math.round(r.mtd/r.goal*100);
+    var pctv=Math.round((r.monthGP||0)/r.goal*100);
     var nbaT=(r.nba_wk1||0)+(r.nba_wk2||0)+(r.nba_wk3||0)+(r.nba_wk4||0)+(r.nba_wk5||0);
     var rC=i===0?'rk1':i===1?'rk2':i===2?'rk3':'rko';
     var cells='';
@@ -482,7 +481,7 @@ function renderPrevMonth(){
       var ldS=(ld!=null)?'<br><span style="font-size:9px;color:var(--text2)">'+ld+' ld</span>':'';
       cells+='<td class="gp-cell">'+gpD+nbaB+ldS+'</td><td class="calls-cell">'+cl+'</td>';
     }
-    pmRows+='<tr><td><span class="rk '+rC+'" style="margin-right:6px">'+(i+1)+'</span><strong style="font-weight:500">'+r.name+'</strong><br><span style="font-size:10px;color:var(--text2)">'+(r.team==='intrusion'?'Intrusion':'Chamblee')+' · goal: '+fmtS(r.goal)+'</span></td>'+cells+'<td><strong>'+fmt(r.mtd)+'</strong></td><td><span class="bd '+(pctv>=40?'bg2':pctv>=20?'ba2':'br2')+'">'+pctv+'%</span></td><td>'+(nbaT?'<span class="bd bp2">'+nbaT+'</span>':'&#8212;')+'</td></tr>';
+    pmRows+='<tr><td><span class="rk '+rC+'" style="margin-right:6px">'+(i+1)+'</span><strong style="font-weight:500">'+r.name+'</strong><br><span style="font-size:10px;color:var(--text2)">'+(r.team==='intrusion'?'Intrusion':'Chamblee')+' · goal: '+fmtS(r.goal)+'</span></td>'+cells+'<td><strong>'+fmt(r.monthGP||0)+'</strong></td><td><span class="bd '+(pctv>=40?'bg2':pctv>=20?'ba2':'br2')+'">'+pctv+'%</span></td><td>'+(nbaT?'<span class="bd bp2">'+nbaT+'</span>':'&#8212;')+'</td></tr>';
   }
   document.getElementById('pmRepTable').innerHTML=pmRows;
   var tiReps=pm.reps.filter(function(h){return h.team==='intrusion';});
@@ -522,13 +521,13 @@ function renderPrevMonth(){
 function renderPrevWeeks(reps){
   var hist=JUNE_HISTORY;
   var cw=D.meta.curWeek||5;
-  var WD=D.meta.weekDates||['Nov 2–6','Nov 9–13','Nov 16–20','Nov 23–27','Nov 30'];
+  var WD=D.meta.weekDates||['Nov 30 – Dec 4','Dec 7–11','Dec 14–18','Dec 21–25','Dec 28–31'];
   hist.reps.forEach(function(h){
     var live=reps.find(function(r){return r.name===h.name;});
     if(live){ h['wk'+cw]=wkGP(live); h['wk'+cw+'c']=wkCalls(live); h['wk'+cw+'l']=wkLoads(live); }
   });
   var totalMonthNBAs=hist.reps.reduce(function(s,h){var l=reps.find(function(r){return r.name===h.name;});return s+(h.nba_wk1||0)+(h.nba_wk2||0)+(h.nba_wk3||0)+(h.nba_wk4||0)+(l?l.nba:0);},0);
-  document.getElementById('moNBABadge').innerHTML='<span class="bd bp2" style="font-size:12px;padding:4px 10px">&#9733; '+totalMonthNBAs+' NBAs in November</span>';
+  document.getElementById('moNBABadge').innerHTML='<span class="bd bp2" style="font-size:12px;padding:4px 10px">&#9733; '+totalMonthNBAs+' NBAs in December</span>';
   document.getElementById('pwNote').textContent='Week '+cw+' ('+WD[cw-1]+') is in progress (Day '+D.meta.dayOfWeek+' of '+D.meta.totalDays+') — GP and calls are current totals'+(cw>1?'; earlier weeks are locked.':'. Weeks '+(cw+1)+'–5 have not started.');
   function cellPair(wd){
     if(wd.gp===null||wd.st==='fut') return '<td class="gp-cell"><span style="color:var(--text2)">&#8212;</span></td><td class="calls-cell"><span style="color:var(--text2)">&#8212;</span></td>';
